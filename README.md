@@ -29,6 +29,7 @@ STATE="$HOME/.cache/game-disc-state"
 mkdir -p "$HOME/.cache"
 
 case "$LABEL" in
+# These are just examples of some games you could have, just as reference.
 
     "HOLLOW_KNIGHT")
         APPID="367520"
